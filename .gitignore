@@ -1,0 +1,6 @@
+build/
+.toolchain/
+__pycache__/
+.DS_Store
+*.log
+.public-safe.local
