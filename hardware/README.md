@@ -8,7 +8,7 @@
 | 审核制板文件 | [Gerber 与钻孔](W1/Gerber.zip) |
 | 备料与接线 | [BOM](W1/BOM.csv) / [网表](W1/Wiring.csv) |
 | 装配 | [位号与方向](W1/Assembly.pdf) / [背面图](W1/Back.pdf) |
-| 结构试配 | [STEP](W1/KCD-01-W1.step) / [交互预览](https://uaih3k9x.github.io/kirisame-kcd01/) |
+| 结构试配 | [STEP](W1/KCD-01-W1.step) / [交互预览](https://htmlpreview.github.io/?https://github.com/uaih3k9x/kirisame-kcd01/blob/6e81fccebd87cf1ddd92ce72172cdd80b106c68c/docs/index.html) |
 
 下载仓库可用支持 WebGL 2 的浏览器直接打开 `docs/index.html`。切换焊接面、拖动分解滑块，或按位号定位器件。屏、PB06、J2 等均为近似模型，装配前请核对实物尺寸和排线方向。
 
