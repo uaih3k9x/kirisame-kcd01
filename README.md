@@ -2,7 +2,9 @@
 
 一块给 CD 机用的面板。旋钮、按键、数码管和歌词屏，由一颗 CH32V305CCT6 驱动。
 
-**仅适用 W1 样板，尚未实板验证。先断电、不接屏，读完[首烧步骤](firmware-ch32/README.md#首次烧录)再动手。**
+[在线拆看 3D 面板](https://uaih3k9x.github.io/kirisame-kcd01/) / [PCB 工程与制板文件](hardware/) / [装配图](hardware/W1/Assembly.pdf)
+
+**W1 首板已到，目前处于 EVT 阶段，尚未完成上电验证。先断电、不接屏，读完[首烧步骤](firmware-ch32/README.md#首次烧录)再动手。**
 
 ## 烧录
 
@@ -25,4 +27,4 @@
 
 ## 许可
 
-项目原创代码采用 [MIT](LICENSE)。[沁恒头文件](firmware-ch32/vendor/wch/SOURCE.md)保留原声明，仅用于沁恒芯片。内置字形遵循 [SIL OFL 1.1](firmware-ch32/app/LXGW-OFL.txt)。预编译固件供 W1 样板自用调试，USB VID/PID 沿用厂商示例，请勿直接用于产品。
+[原创硬件设计](hardware/)采用 [CERN-OHL-P-2.0](hardware/LICENSE.txt)。预览页内嵌的 Three.js 保留原 MIT 声明。项目原创代码采用 [MIT](LICENSE)。[沁恒头文件](firmware-ch32/vendor/wch/SOURCE.md)保留原声明，仅用于沁恒芯片。内置字形遵循 [SIL OFL 1.1](firmware-ch32/app/LXGW-OFL.txt)。预编译固件供 W1 样板自用调试，USB VID/PID 沿用厂商示例，请勿直接用于产品。

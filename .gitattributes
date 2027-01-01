@@ -1,0 +1,5 @@
+hardware/W1/*.pdf binary
+hardware/W1/*.step binary
+hardware/W1/*.epro2 binary
+hardware/W1/*.csv -text whitespace=cr-at-eol
+docs/index.html -text
